@@ -1,0 +1,6 @@
+# Desktop JSON Formatter Requirements
+# No external dependencies required - uses only Python standard library
+# tkinter is included with Python installation
+
+# Optional: For enhanced styling (if needed in future)
+# ttkthemes>=3.2.2 
